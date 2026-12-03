@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa de Bolos Pamyslu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu Superior com a Logo -->
+    <header class="menu">
+        <div class="menu-container">
+            <a class="menu-logo" href="#inicio">
+                <img src="pamyslu_logo.jpg.png" alt="Casa de Bolos Pamyslu">
+            </a>
+            <nav class="menu-nav">
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#sabores">Sabores</a></li>
+                    <li><a href="#produtos">Especiais</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <main id="inicio" class="intro">
+        <h1>Bolos caseiros com<br>sabor de infância</h1>
+        <p>direto do forno para a sua mesa</p>
+    </main>
+
+    <!-- Seção "Uma Mistura de" -->
+    <section id="sobre" class="sobre">
+        <h2>Uma Mistura de</h2>
+        <div class="sobre-container">
+            <div class="sobre-item">
+                <img src="bolo-1.jpg" alt="Bolos Caseiros Tradicionais">
+                <h3>Receitas Caseiras</h3>
+            </div>
+            <div class="sobre-item">
+                <img src="bolo-2.jpg" alt="Mini Bolos Vulcão Recheados">
+                <h3>Coberturas Cremosas</h3>
+            </div>
+        </div>
+        <p>
+            Cada receita é preparada diariamente com ingredientes selecionados, massa fofinha e aquele aroma inconfundível de bolo saindo do forno. Do clássico fubá cremoso ao mini vulcão recheado, levamos aconchego para o seu café.
+        </p>
+    </section>
+
+    <!-- Seção Sabores / Linhas -->
+    <section id="sabores" class="produtos">
+        <div class="produtos-container">
+            <div class="produtos-item">
+                <h2 class="produtos-tradicionais">Tradicionais</h2>
+                <p>
+                    Sabores clássicos assados todos os dias: Mandioca cremosa, Laranja natural, Iogurte fofinho, Fubá Cremoso, Milho verde e Cenoura com gotas de chocolate.
+                </p>
+            </div>
+            <div class="produtos-item">
+                <h2 class="produtos-vulcao">Mini Vulcão</h2>
+                <p>
+                    Bolos individuais com cobertura generosa que escorre ao cortar: Brigadeiro tradicional, Leite Ninho, Casadinho e Chocolate intenso.
+                </p>
+            </div>
+            <div class="produtos-item">
+                <h2 class="produtos-sequilhos">Sequilhos & Mais</h2>
+                <p>
+                    Biscoitinhos artesanais que derretem na boca (tradicional, chocolate e gotas) e linha prática de marmitas congeladas com mais de 30 opções.
+                </p>
+            </div>
+        </div>
+        <a class="produtos-btn" href="#contato">Encomendar Agora</a>
+    </section>
+
+    <!-- Seção Vitrine / Especiais -->
+    <section id="produtos" class="locais">
+        <div class="locais-item">
+            <img src="loja-1.jpg" alt="Vitrine de Bolos Caseiros">
+            <div>
+                <h2>Bolos Fresquinhos na Vitrine</h2>
+                <p>
+                    Produção diária com opções inteiras para o café da tarde, reuniões em família ou comemorações especiais. Consulte os sabores disponíveis no dia.
+                </p>
+                <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20ver%20os%20bolos%20disponíveis%20hoje." target="_blank">Ver Disponíveis</a>
+            </div>
+        </div>
+
+        <div class="locais-item">
+            <img src="loja-2.jpg" alt="Sequilhos Artesanais">
+            <div>
+                <h2>Sequilhos Artesanais</h2>
+                <p>
+                    Pacotes fresquinhos e crocantes na medida certa para acompanhar um café coado ou presentear quem você gosta.
+                </p>
+                <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20pedir%20sequilhos." target="_blank">Pedir Sequilhos</a>
+            </div>
+        </div>
+
+        <div class="locais-item">
+            <img src="loja-3.jpg" alt="Marmitas Congeladas">
+            <div>
+                <h2>Marmitas Congeladas</h2>
+                <p>
+                    Novidade na loja: mais de 30 opções de refeições caseiras congeladas a partir de R$ 19,99, com entrega rápida na região.
+                </p>
+                <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20o%20cardápio%20de%20marmitas." target="_blank">Ver Cardápio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Encomenda -->
+    <section id="contato" class="assine">
+        <div class="assine-container">
+            <div class="assine-info">
+                <h2>Faça sua Encomenda</h2>
+                <p>Receba o cardápio do dia ou envie seu pedido direto pelo WhatsApp</p>
+            </div>
+            <form id="form-pedido" class="assine-form" onsubmit="enviarWhatsApp(event)">
+                <label for="nome-cliente">Seu Nome ou Sabor Desejado</label>
+                <input type="text" id="nome-cliente" placeholder="Ex: Bolo de Fubá Cremoso" required>
+                <button type="submit">Pedir no WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>
+                Casa de Bolos • Rua das Flores, 123 – Jardim Exemplo<br>
+                Atendimento de Segunda a Sábado, das 08h às 18h • WhatsApp: (11) 99999-9999
+            </p>
+            <div class="footer-logo">
+                <img src="pamyslu_logo.jpg.png" alt="Logo Casa de Bolos">
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function enviarWhatsApp(event) {
+            event.preventDefault();
+            const campo = document.getElementById('nome-cliente');
+            const texto = campo.value.trim();
+            if (texto) {
+                const mensagem = encodeURIComponent(`Olá! Gostaria de encomendar: ${texto}`);
+                window.open(`https://wa.me/5511999999999?text=${mensagem}`, '_blank');
+                campo.value = '';
+            }
+        }
+    </script>
+</body>
+</html>

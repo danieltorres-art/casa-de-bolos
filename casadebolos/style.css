@@ -1,0 +1,398 @@
+/* Reset */
+body, h1, h2, h3, p, ul {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    color: #4a2518;
+    background-color: #fff9fb;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    background-color: #fce4ef;
+}
+
+/* Menu Superior */
+.menu {
+    background: #fff0f6;
+    padding: 16px 0;
+    border-bottom: 2px solid #f7c6dc;
+}
+
+.menu-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu-logo img {
+    height: 130px;
+    width: auto;
+    border-radius: 14px;
+    background-color: transparent;
+}
+
+.menu-nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.menu-nav a {
+    display: block;
+    padding: 10px 14px;
+    text-decoration: none;
+    color: #4a2518;
+    font-size: 1.15em;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.menu-nav a:hover {
+    color: #d81b60;
+}
+
+/* Intro / Banner Principal */
+.intro {
+    background: linear-gradient(rgba(74, 37, 24, 0.72), rgba(216, 27, 96, 0.68)),
+                url('bg-intro.jpg') no-repeat center center;
+    background-size: cover;
+    padding: 140px 15px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.intro h1 {
+    text-transform: uppercase;
+    font-size: 3em;
+    line-height: 1.15;
+}
+
+.intro h1::after {
+    content: '';
+    display: block;
+    width: 28px;
+    height: 4px;
+    background: #f9d0e3;
+    margin: 14px auto;
+}
+
+.intro p {
+    font-style: italic;
+    font-size: 1.2em;
+    color: #ffe8f2;
+}
+
+/* Seção Sobre */
+.sobre {
+    padding: 60px 15px;
+}
+
+.sobre h2 {
+    text-align: center;
+    font-size: 2.25em;
+    margin-bottom: 50px;
+    color: #d81b60;
+}
+
+.sobre-container {
+    max-width: 960px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.sobre-item {
+    position: relative;
+}
+
+.sobre-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.sobre-item h3 {
+    font-size: 2em;
+    line-height: 1em;
+    background: #d81b60;
+    color: #ffffff;
+    font-style: italic;
+    font-weight: normal;
+    text-align: center;
+    padding: 10px 0;
+    width: 240px;
+    position: relative;
+    top: -25px;
+}
+
+.sobre > p {
+    font-size: 1.125em;
+    line-height: 1.5em;
+    font-style: italic;
+    text-align: center;
+    margin: 15px auto 0;
+    max-width: 560px;
+    color: #5c3324;
+}
+
+/* Seção Sabores / Produtos */
+.produtos {
+    background: #fcebf2;
+    padding: 60px 15px;
+    border-top: 3px solid #f5c2d8;
+    border-bottom: 3px solid #f5c2d8;
+}
+
+.produtos-container {
+    max-width: 960px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.produtos-item h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #4a2518;
+}
+
+.produtos-item h2::before {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 100px;
+    background: currentColor;
+    border-radius: 50%;
+    margin: 20px auto;
+    border: 5px solid #fcebf2;
+    box-shadow: 0 0 0 5px currentColor;
+}
+
+h2.produtos-tradicionais::before {
+    color: #f472b6;
+}
+
+h2.produtos-vulcao::before {
+    color: #d81b60;
+}
+
+h2.produtos-sequilhos::before {
+    color: #5c3324;
+}
+
+.produtos-item p {
+    font-size: 0.95em;
+    line-height: 1.5em;
+    color: #4a2518;
+}
+
+.produtos-btn {
+    width: 220px;
+    border: 3px solid #d81b60;
+    color: #d81b60;
+    text-decoration: none;
+    display: block;
+    font-size: 1.125em;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 15px 0;
+    margin: 40px auto 0;
+    transition: all 0.25s ease;
+}
+
+.produtos-btn:hover {
+    background: #d81b60;
+    color: #ffffff;
+}
+
+/* Seção Vitrine / Especiais */
+.locais {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 15px;
+}
+
+.locais-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    margin: 50px 0;
+}
+
+.locais-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.locais-item h2 {
+    font-size: 2em;
+    margin-bottom: 16px;
+    color: #d81b60;
+}
+
+.locais-item p {
+    font-size: 1.08em;
+    line-height: 1.5em;
+    max-width: 380px;
+    margin-bottom: 30px;
+    color: #5c3324;
+}
+
+.locais-item a {
+    font-size: 1.05em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 3px solid #d81b60;
+    color: #d81b60;
+    padding: 10px 22px;
+    font-weight: bold;
+    transition: all 0.25s ease;
+}
+
+.locais-item a:hover {
+    background: #d81b60;
+    color: #ffffff;
+}
+
+/* Seção Encomenda */
+.assine {
+    background: #fcebf2;
+    padding: 45px 15px;
+    border-top: 3px solid #f5c2d8;
+}
+
+.assine-container {
+    max-width: 960px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.assine-info h2 {
+    font-size: 2.1em;
+    color: #4a2518;
+}
+
+.assine-info p {
+    font-size: 1.25em;
+    font-style: italic;
+    color: #7a3b4e;
+}
+
+.assine-form {
+    display: flex;
+}
+
+.assine-form label {
+    display: none;
+}
+
+.assine-form input {
+    flex: 1;
+    border: 3px solid #d81b60;
+    background: #ffffff;
+    font-size: 1.1em;
+    font-style: italic;
+    font-family: Georgia, serif;
+    padding: 12px;
+    outline: none;
+}
+
+.assine-form button {
+    background: #d81b60;
+    border: none;
+    font-family: Georgia, serif;
+    text-transform: uppercase;
+    font-size: 1em;
+    font-weight: bold;
+    color: #ffffff;
+    padding: 14px 20px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.assine-form button:hover {
+    background: #4a2518;
+}
+
+/* Rodapé */
+.footer {
+    background: #f7d6e6;
+    padding: 35px 15px;
+}
+
+.footer-container {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer p {
+    font-size: 1em;
+    line-height: 1.5em;
+    color: #4a2518;
+}
+
+.footer-logo img {
+    height: 110px;
+    width: auto;
+    border-radius: 14px;
+    background-color: transparent;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .menu-logo img {
+        height: 95px;
+    }
+
+    .intro {
+        padding: 80px 15px;
+    }
+
+    .intro h1 {
+        font-size: 2.2em;
+    }
+
+    .sobre-container,
+    .produtos-container,
+    .locais-item,
+    .assine-container {
+        grid-template-columns: 1fr;
+    }
+
+    .assine-form {
+        flex-direction: column;
+    }
+
+    .assine-form input {
+        margin-bottom: 10px;
+    }
+}
